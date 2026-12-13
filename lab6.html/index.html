@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <!-- Header introducing the quiz -->
+        <header>
+            <h1>Web Development Quiz</h1>
+            <p>Answer each question before the timer runs out!</p>
+        </header>
+
+        <!-- Section for questions, options, and timer -->
+        <main id="quiz-body">
+            <div class="status-bar">
+                <span id="question-progress">Question 1 of 5</span>
+                <span id="timer">Time Left: 15s</span>
+            </div>
+
+            <h2 id="question-text">Question goes here</h2>
+            <div id="options-container" class="options-grid"></div>
+
+            <!-- Section to show immediate feedback -->
+            <p id="feedback" class="feedback"></p>
+
+            <!-- Buttons to submit and navigate -->
+            <div class="controls">
+                <button id="submit-btn" onclick="checkAnswer()">Submit Answer</button>
+                <button id="next-btn" onclick="nextQuestion()" style="display: none;">Next Question</button>
+            </div>
+        </main>
+
+        <!-- Footer displaying final score -->
+        <footer id="quiz-footer">
+            <p id="score-display"></p>
+            <button id="restart-btn" onclick="startQuiz()" style="display: none;">Restart Quiz</button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

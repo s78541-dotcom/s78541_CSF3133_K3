@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.quiz-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+    color: #2c3e50;
+}
+
+header p {
+    margin: 0;
+    color: #7f8c8d;
+    font-size: 14px;
+}
+
+.status-bar {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    color: #34495e;
+    margin-bottom: 15px;
+}
+
+#timer {
+    color: #e74c3c;
+}
+
+#question-text {
+    font-size: 18px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-label {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    border: 1px solid #dcdde1;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.option-label:hover {
+    background-color: #f1f2f6;
+}
+
+.option-label input[type="radio"] {
+    margin-right: 12px;
+}
+
+.feedback {
+    font-weight: bold;
+    margin-top: 15px;
+    min-height: 22px;
+}
+
+.correct {
+    color: #27ae60;
+}
+
+.incorrect {
+    color: #c0392b;
+}
+
+.controls {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #fff;
+    background-color: #007BFF;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#next-btn {
+    background-color: #28a745;
+}
+
+#next-btn:hover {
+    background-color: #218838;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#score-display {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e50;
+}

@@ -1,0 +1,624 @@
+/* Custom Stray Kids Cyber & Dark Concert Aesthetic */
+:root {
+    --primary-color: #e11d48; /* Cyber Red */
+    --secondary-color: #06b6d4; /* Cyan Accent */
+    --bg-dark: #090d16;
+    --card-bg: #111827;
+    --text-light: #f8fafc;
+    --text-muted: #94a3b8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Montserrat', 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    overflow-x: hidden;
+}
+
+/* 3. Side Navigation (Stray Kids Cyber Theme) */
+.sidenav {
+    height: 100%;
+    width: 220px;
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    background-color: #020617;
+    border-right: 2px solid rgba(225, 29, 72, 0.3);
+    padding-top: 25px;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    padding: 0 20px 25px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 20px;
+}
+
+.skz-mini-logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin-right: 10px;
+    border: 2px solid var(--primary-color);
+}
+
+.nav-logo span {
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--text-light);
+    font-size: 15px;
+}
+
+.sidenav a {
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    border-left: 3px solid transparent;
+}
+
+.sidenav a i {
+    margin-right: 12px;
+    font-size: 16px;
+    width: 20px;
+    text-align: center;
+}
+
+.sidenav a:hover {
+    color: var(--text-light);
+    background-color: rgba(225, 29, 72, 0.15);
+    border-left: 3px solid var(--primary-color);
+    padding-left: 26px;
+}
+
+.main-content {
+    margin-left: 220px;
+}
+
+/* Sections Styling */
+.section {
+    padding: 70px 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-header h2 {
+    font-size: 2rem;
+    letter-spacing: 2px;
+    color: var(--text-light);
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.section-header p {
+    color: var(--secondary-color);
+    font-size: 0.95rem;
+    margin-top: 5px;
+    letter-spacing: 1px;
+}
+
+.bg-dark-accent {
+    background-color: #0b1120;
+    border-radius: 12px;
+}
+
+/* 1. Transparent Image Text (Hero Banner) */
+.hero-container {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+}
+
+.hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.45) contrast(1.1);
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to top, rgba(9, 13, 22, 0.95) 15%, rgba(9, 13, 22, 0.6) 60%, transparent 100%);
+    color: var(--text-light);
+    padding: 50px 40px 40px 40px;
+    text-align: left;
+}
+
+.tour-tag {
+    background: var(--primary-color);
+    color: white;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 4px;
+    letter-spacing: 2px;
+}
+
+.hero-text h1 {
+    font-size: 3.2rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-top: 10px;
+    text-shadow: 0 0 10px rgba(225, 29, 72, 0.5);
+}
+
+.tour-sub {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 5px 0 12px;
+}
+
+.tour-desc {
+    font-size: 1rem;
+    max-width: 750px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 28px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 4px;
+    letter-spacing: 1.5px;
+    box-shadow: 0 0 15px rgba(225, 29, 72, 0.6);
+    transition: 0.3s;
+}
+
+.btn-cta:hover {
+    background-color: #f43f5e;
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(225, 29, 72, 0.8);
+}
+
+/* 4. Automatic Slideshow */
+.slideshow-container {
+    max-width: 900px;
+    position: relative;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.mySlides {
+    display: none;
+    position: relative;
+}
+
+.mySlides img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    display: block;
+}
+
+.caption {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 16px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.85));
+    letter-spacing: 1px;
+}
+
+.dot-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.dot {
+    height: 10px;
+    width: 10px;
+    margin: 0 5px;
+    background-color: #334155;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+    cursor: pointer;
+}
+
+.active-dot {
+    background-color: var(--primary-color);
+    box-shadow: 0 0 8px var(--primary-color);
+}
+
+.fade {
+    animation: fadeEffect 1.2s;
+}
+
+@keyframes fadeEffect {
+    from { opacity: 0.4; }
+    to { opacity: 1; }
+}
+
+/* 5. Profile Cards (Members Grid) */
+.members-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    justify-content: center;
+}
+
+.profile-card {
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(225, 29, 72, 0.25);
+    border-color: rgba(225, 29, 72, 0.4);
+}
+
+.card-img-wrapper {
+    position: relative;
+    height: 320px;
+    overflow: hidden;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.profile-card:hover .card-img-wrapper img {
+    transform: scale(1.05);
+}
+
+.member-role {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    background: rgba(225, 29, 72, 0.9);
+    padding: 4px 10px;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 3px;
+    letter-spacing: 1px;
+}
+
+.card-info {
+    padding: 20px;
+}
+
+.card-info h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+    color: var(--text-light);
+}
+
+.card-info .position {
+    color: var(--secondary-color);
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.card-info p {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.social-icons {
+    margin-top: 16px;
+    display: flex;
+    gap: 12px;
+}
+
+.social-icons a {
+    color: var(--text-muted);
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--primary-color);
+}
+
+/* 6. Progress Bar (Ticket Status) */
+.ticket-status-box {
+    max-width: 800px;
+    margin: auto;
+    background: #020617;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.skill-box {
+    margin-bottom: 22px;
+}
+
+.skill-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    letter-spacing: 0.5px;
+}
+
+.percent-label {
+    color: var(--primary-color);
+}
+
+.progress-container {
+    width: 100%;
+    background-color: #1e293b;
+    border-radius: 30px;
+    overflow: hidden;
+    height: 24px;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    line-height: 24px;
+    text-align: right;
+    padding-right: 15px;
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    border-radius: 30px;
+    transition: width 1.5s cubic-bezier(0.1, 0.8, 0.2, 1);
+}
+
+.vip-bar { background: linear-gradient(90deg, #be123c, #e11d48); }
+.cat1-bar { background: linear-gradient(90deg, #0369a1, #0284c7); }
+.general-bar { background: linear-gradient(90deg, #0d9488, #14b8a6); }
+
+.btn-animate {
+    display: block;
+    margin: 25px auto 0;
+    padding: 10px 22px;
+    background-color: transparent;
+    color: var(--secondary-color);
+    border: 1.5px solid var(--secondary-color);
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-animate:hover {
+    background-color: var(--secondary-color);
+    color: #020617;
+    box-shadow: 0 0 12px rgba(6, 182, 212, 0.5);
+}
+
+/* 7. Collapsible Section */
+.collapsible {
+    background-color: var(--card-bg);
+    color: var(--text-light);
+    cursor: pointer;
+    padding: 18px 22px;
+    width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    text-align: left;
+    outline: none;
+    font-size: 15px;
+    font-weight: 700;
+    margin-top: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+}
+
+.collapsible i {
+    margin-right: 12px;
+    color: var(--primary-color);
+}
+
+.collapsible:hover, .collapsible.active {
+    background-color: #1e293b;
+    border-color: var(--primary-color);
+}
+
+.content {
+    padding: 0 22px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    background-color: #0d1321;
+    border-radius: 0 0 8px 8px;
+    border-left: 3px solid var(--primary-color);
+}
+
+.content p {
+    padding: 16px 0;
+    font-size: 0.92rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+/* 2. Form on Image (STAY Presale Access) */
+.form-bg-container {
+    background-image: url("https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=1600&auto=format&fit=crop");
+    min-height: 540px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 40px 60px;
+    position: relative;
+}
+
+.form-bg-container::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(9, 13, 22, 0.7);
+}
+
+.form-overlay-box {
+    position: relative;
+    z-index: 2;
+    max-width: 420px;
+    width: 100%;
+    padding: 35px;
+    background: rgba(17, 24, 39, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(225, 29, 72, 0.4);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.form-header h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: var(--text-light);
+    margin-bottom: 5px;
+}
+
+.form-header p {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 22px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: var(--text-light);
+}
+
+.form-group label i {
+    margin-right: 6px;
+    color: var(--secondary-color);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #334155;
+    border-radius: 6px;
+    background: #090d16;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 5px rgba(225, 29, 72, 0.5);
+}
+
+.btn-submit {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 14px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    width: 100%;
+    font-size: 14px;
+    border-radius: 6px;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(225, 29, 72, 0.4);
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #f43f5e;
+    box-shadow: 0 4px 16px rgba(225, 29, 72, 0.6);
+}
+
+.form-note {
+    font-size: 0.72rem;
+    color: #64748b;
+    text-align: center;
+    margin-top: 12px;
+}
+
+/* Responsive Mobile Rules */
+@media screen and (max-width: 850px) {
+    .sidenav {
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px 0;
+        border-right: none;
+        border-bottom: 1px solid rgba(225, 29, 72, 0.3);
+    }
+    .nav-logo {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 5px;
+        padding-bottom: 10px;
+        border-bottom: none;
+    }
+    .sidenav a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+    .form-bg-container {
+        justify-content: center;
+        padding: 25px;
+    }
+}

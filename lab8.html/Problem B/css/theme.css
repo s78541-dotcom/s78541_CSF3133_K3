@@ -1,0 +1,120 @@
+/* ===== 1. Theme Variables & Typography ===== */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+  --tz-accent: #FBBF24;
+  --tz-dark: #1E1B4B;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: #1F2937;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: "Poppins", sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* ===== 2. Navigation Bar ===== */
+.tz-navbar {
+  background-color: #6D28D9;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.tz-navbar .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 500;
+}
+
+.tz-navbar .nav-link:hover,
+.tz-navbar .nav-link.active {
+  color: var(--tz-accent);
+  border-bottom: 2px solid var(--tz-accent);
+}
+
+/* ===== 3. Branded Buttons ===== */
+.tz-btn-accent {
+  background-color: var(--tz-accent);
+  border-color: var(--tz-accent);
+  color: #1E1B4B;
+}
+
+.tz-btn-accent:hover,
+.tz-btn-accent:focus {
+  background-color: #F59E0B;
+  border-color: #F59E0B;
+  color: #1E1B4B;
+}
+
+/* ===== 4. Hero Header ===== */
+.tz-hero {
+  background-image: linear-gradient(125deg, #2E1065 0%, #4C1D95 55%, #1E1B4B 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+.tz-hero-graphic {
+  background-color: #1E1B4B;
+}
+
+/* ===== 5. Section Heading & Product Cards ===== */
+.tz-section-title {
+  border-bottom: 3px solid var(--tz-accent);
+  padding-bottom: 0.35rem;
+}
+
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.tz-card-img {
+  height: 160px;
+  background-size: cover;
+  background-position: center;
+}
+
+.tz-grad-1 {
+  background-image: linear-gradient(135deg, #C4B5FD 0%, #6D28D9 100%);
+}
+
+.tz-grad-2 {
+  background-image: linear-gradient(135deg, #FBBF24 0%, #7C3AED 100%);
+}
+
+.tz-grad-3 {
+  background-image: linear-gradient(135deg, #93C5FD 0%, #1E1B4B 100%);
+}
+
+.tz-price {
+  color: #6D28D9;
+}
+
+/* ===== 6. Contact & Footer ===== */
+.tz-contact-section {
+  background-color: #F5F3FF;
+}
+
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
